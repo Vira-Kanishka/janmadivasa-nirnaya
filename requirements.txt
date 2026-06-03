@@ -1,0 +1,4 @@
+# Janmadivasa — dependencies
+# Swiss Ephemeris Python bindings (import name: swisseph). Moshier mode is used,
+# so no external ephemeris data files are required.
+pyswisseph>=2.10
