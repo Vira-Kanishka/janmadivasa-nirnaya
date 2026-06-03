@@ -1,4 +1,4 @@
-# Janmadivasa
+# Computation of Janmadivasa
 
 Computes the civil (Gregorian) date on which a person's janma-tithi recurs in a given year, at a given place, using the Swiss Ephemeris in dṛk-gaṇita mode.
 
